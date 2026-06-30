@@ -49,7 +49,8 @@ export const portfolioData = {
         items: [
           { name: "Git & GitHub", icon: "git", description: "Control de versiones, flujos de trabajo ramificados (git flow) y despliegue continuo." },
           { name: "Bootstrap", icon: "bootstrap", description: "Uso estratégico de grillas y componentes utilitarios integrados con CSS custom." },
-          { name: "REST APIs", icon: "api", description: "Integración, consumo y estructuración de servicios web e intercambio de datos JSON." }
+          { name: "REST APIs", icon: "api", description: "Integración, consumo y estructuración de servicios web e intercambio de datos JSON." },
+          { name: "IA Agéntica (Antigravity)", icon: "ai", description: "Copilotos agénticos para diseño de arquitectura, generación de recursos y aceleración de código." }
         ]
       }
     ],

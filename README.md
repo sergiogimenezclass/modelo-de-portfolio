@@ -14,6 +14,7 @@ El resultado es un sitio web rápido, responsive, accesible y de diseño ultra-p
 4. **Ficha Técnica Dinámica**: La página `project.html` funciona de forma dinámica. Lee el ID del proyecto desde la URL (`?id=gestion-productos`), busca sus especificaciones en la base de datos local e inyecta la información en el DOM en tiempo real.
 5. **Formulario Interactivo con Persistencia Local**: El formulario de contacto valida inputs semánticos, simula un retardo de red (estado "Enviando..."), guarda el mensaje en el `localStorage` del navegador y dispara alertas flotantes (*Toasts*) temporales.
 6. **Activos Generados por IA**: Incorpora mockups de productos de software reales y un retrato profesional libre de placeholders genéricos.
+7. **IA Agéntica e Ingeniería Asistida**: El portfolio incluye e integra el conocimiento de copilotos y sistemas de IA agéntica como Antigravity en el flujo de trabajo de desarrollo de software moderno.
 
 ---
 
@@ -73,6 +74,13 @@ Se desarrolló `app.js` como el orquestador principal. Este script detecta en qu
 
 ### 6. Simulación de Backend en Cliente
 Se integró persistencia con `localStorage` en el componente del formulario de contacto. Al presionar enviar, el botón cambia su estado e inhabilita clics repetidos mientras ejecuta una animación asíncrona simulada. Posteriormente, guarda la carga útil en memoria local y emite un Toast flotante animado con CSS Transitions.
+
+### 7. Integración de IA Agéntica (Antigravity)
+Este proyecto fue planificado, estructurado y optimizado utilizando el asistente de codificación agéntica **Antigravity** (desarrollado por el equipo de Advanced Agentic Coding de Google DeepMind). Antigravity intervino en:
+* **Diseño del Plan de Arquitectura**: Validación de la estructura multipágina basada en Web Components nativos y diseño del flujo de datos en el cliente.
+* **Diseño de Interfaz y Estilos**: Generación y refinamiento de las reglas personalizadas sobre Bootstrap 5 para garantizar una estética premium.
+* **Generación de Recursos Visuales**: Generación directa mediante IA de los activos de imágenes (mockups de interfaces y retrato profesional) para garantizar un producto libre de placeholders y listo para ser evaluado por reclutadores.
+* **Escalabilidad y Limpieza de Código**: Validación de sintaxis, accesibilidad y semántica HTML5 conforme a las directrices y estándares de la industria.
 
 ---
 
